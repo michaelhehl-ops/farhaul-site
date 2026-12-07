@@ -12,8 +12,6 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <!-- REMOVE the draft-banner before publishing -->
-  <div class="draft-banner">Draft site — not published. Review only.</div>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="bar">
@@ -75,14 +73,7 @@
         <h2 id="contact-title">Contact</h2>
         <p class="lead">Write to us with the form below. We do not publish an email address on this site, which keeps a public inbox from being harvested for spam. Please include an email address so we can reply.</p>
 
-        <!-- GO-LIVE: replace FORM_ID_PLACEHOLDER with the real Formspree form ID.
-             Point that form, in the Formspree dashboard, at Michael's Namecheap Private Email support mailbox.
-             Do not put that mailbox on this page. -->
-        <p class="endpoint-note review-flag"><strong>Placeholder endpoint — not connected yet.</strong> This draft is set to post to Formspree, using the placeholder form ID <code>FORM_ID_PLACEHOLDER</code>. No Formspree account has been created, and submitting the form will not deliver a message until that ID is replaced. See the go-live notes in the project README.</p>
-
-        <form class="form-grid" action="https://formspree.io/f/FORM_ID_PLACEHOLDER" method="POST" accept-charset="UTF-8">
-          <!-- Formspree: send the visitor to our no-JS success page after a good submit. -->
-          <input type="hidden" name="_next" value="https://farhaul.app/thanks.html">
+        <form class="form-grid" action="https://formspree.io/f/xbgyldoo" method="POST" accept-charset="UTF-8">
           <input type="hidden" name="_subject" value="Farhaul website message">
 
           <div class="form-row-2">
@@ -117,21 +108,17 @@
             <input type="text" id="company" name="_gotcha" tabindex="-1" autocomplete="off">
           </div>
 
-          <!-- GO-LIVE: add a free invisible bot check in this slot.
-               Option A — Cloudflare Turnstile (add your site key, then the script below):
+          <!-- Optional bot check (not enabled). Cloudflare Turnstile can be added later:
                  <div class="cf-turnstile" data-sitekey="YOUR_TURNSTILE_SITE_KEY"></div>
                  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
-               Option B — enable Formspree’s own CAPTCHA in the Formspree dashboard (no widget markup required on this page).
+               Or enable Formspree’s own CAPTCHA in the Formspree dashboard.
                Do not load the Turnstile script until a real site key is in place. -->
-          <div class="captcha-slot" data-status="placeholder">
-            <p><strong>Bot check (to be added):</strong> Reserved slot for Cloudflare Turnstile or Formspree’s own CAPTCHA. No challenge is loaded on this draft, and no site key has been set.</p>
-          </div>
 
           <div class="form-actions">
             <button type="submit">Send message</button>
           </div>
         </form>
-        <p class="hint" style="color:var(--muted);font-size:0.9rem;margin:0.9rem 0 0;">If the message is sent, you will be taken to a thank-you page. If something goes wrong, you will see an error — use the back button and try again, or open the <a href="form-error.html">form error</a> page for what to do next.</p>
+        <p class="hint" style="color:var(--muted);font-size:0.9rem;margin:0.9rem 0 0;">After you send a message, Formspree will show a thank-you page. If something goes wrong, go back and try again.</p>
       </section>
     </div>
   </main>

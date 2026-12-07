@@ -74,17 +74,6 @@ a:hover { color: #7ee0e7; }
 }
 .skip:focus { top: 0.75rem; }
 
-/* —— Draft banner: remove .draft-banner from HTML before publishing —— */
-.draft-banner {
-  background: var(--amber);
-  color: var(--ink);
-  text-align: center;
-  font-size: 0.82rem;
-  font-weight: 650;
-  letter-spacing: 0.01em;
-  padding: 0.45rem var(--pad);
-  line-height: 1.35;
-}
 
 /* —— Header —— */
 .site-header {
@@ -492,27 +481,6 @@ section h2 {
 .prose li { margin: 0 0 0.4rem; }
 .prose li::marker { color: var(--amber); }
 .prose .muted, .prose .note { color: var(--muted); }
-.review-flag {
-  background: rgba(242, 168, 59, 0.1);
-  border: 1px solid rgba(242, 168, 59, 0.35);
-  border-radius: var(--radius-sm);
-  padding: 0.8rem 1rem;
-  color: var(--text);
-  font-size: 0.95rem;
-  margin: 1rem 0;
-}
-.review-flag strong { color: var(--amber); }
-.placeholder {
-  display: inline-block;
-  background: var(--panel-raised);
-  border: 1px dashed var(--amber);
-  color: var(--amber);
-  font-weight: 650;
-  padding: 0.15rem 0.5rem;
-  border-radius: 6px;
-  font-style: normal;
-  letter-spacing: 0.01em;
-}
 
 .faq details {
   background: var(--panel);
@@ -633,7 +601,7 @@ section h2 {
 .not-found h1 { font-size: 2.2rem; margin-bottom: 0.5rem; }
 
 @media print {
-  .draft-banner, .site-header, .site-footer .nav { display: none; }
+  .site-header, .site-footer .nav { display: none; }
   body { background: #fff; color: #111; }
   .prose p, .prose li { color: #111; }
   a { color: #000; }
