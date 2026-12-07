@@ -1,7 +1,7 @@
 {
   "name": "Farhaul",
   "short_name": "Farhaul",
-  "description": "A free, ad-free space-trading RPG for iPhone, iPad, and iPhone Duo.",
+  "description": "A free, ad-free space-trading RPG for iPhone and iPad, optimized for iPhone Duo.",
   "start_url": "/",
   "display": "browser",
   "background_color": "#0B1220",
