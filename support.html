@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — Farhaul</title>
+  <meta name="description" content="Help with Farhaul: how contracts, faction colors, and encounters work, and a contact form for testers and players.">
+  <meta name="theme-color" content="#0B1220">
+  <link rel="icon" href="images/icon/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/icon/favicon-32.png">
+  <link rel="apple-touch-icon" href="images/icon/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- REMOVE the draft-banner before publishing -->
+  <div class="draft-banner">Draft site — not published. Review only.</div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="index.html">
+        <img src="images/icon/mark.png" width="36" height="36" alt="">
+        <span class="brand-name">Farhaul</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html#features">Features</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html" aria-current="page">Support</a>
+      </nav>
+      <span class="store-btn" aria-disabled="true">
+        <span class="eyebrow">App Store</span>
+        <span class="label">Coming soon</span>
+      </span>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="page-hero">
+      <div class="wrap narrow">
+        <h1>Support</h1>
+        <p class="meta">How the game works, how testers can send feedback, and a form to reach us — without publishing an inbox on the open web.</p>
+      </div>
+    </header>
+
+    <div class="prose wrap narrow">
+      <h2>Questions</h2>
+      <div class="faq">
+        <details open>
+          <summary>How do contracts finish?</summary>
+          <p>A contract finishes when you fly to the destination it lists, with the cargo still in your hold. Most have a “by day …” deadline. If you arrive late, the contract fails and that faction thinks less of you. Bounty contracts also mean you have to win the fight with the target along the way. You can hold up to five contracts at a time, so it helps to start with the tightest deadlines.</p>
+        </details>
+        <details>
+          <summary>What do the colors on the galaxy map mean?</summary>
+          <p>Each system is colored by the faction that holds it: <strong style="color:#5c9ef2">blue</strong> for the Meridian Union, <strong style="color:#f2bf4d">gold</strong> for the Freeport Compact, <strong style="color:#cc6152">red</strong> for the Iron Directorate, and <strong style="color:#8ccc73">green</strong> for the Outer Reach. Their laws, and how they feel about you, travel with you from dock to dock.</p>
+        </details>
+        <details>
+          <summary>What happens during a jump?</summary>
+          <p>When you jump between systems, there is a chance of running into someone or something on the way. The risk is shown on the jump card before you commit: longer jumps and lower-security space mean more trouble. You might meet pirates or bounty hunters, a patrol that wants to inspect your hold, a merchant you can trade with, a distress signal, or something strange — and many jumps are simply quiet.</p>
+          <p>You decide whether to fight, flee, talk, help, or look the other way. That choice is part of the run, not a pop-up tax.</p>
+        </details>
+        <details>
+          <summary>How do I send TestFlight feedback?</summary>
+          <p>If you are a tester, open the TestFlight app, select Farhaul, and use Send Beta Feedback. Mention the device you are on and what you were doing when something felt off. Screenshots from the phone help. You can also use the form below if the question is not tied to a specific build.</p>
+        </details>
+        <details>
+          <summary>Is Farhaul really free, with no ads?</summary>
+          <p>Yes. The game is free to play and has no advertisements. Optional Sign in with Apple is only for private iCloud sync. Optional Game Center is only for leaderboards and achievements. Neither is required, and the game plays fully offline as a guest.</p>
+        </details>
+        <details>
+          <summary>Which devices does it support?</summary>
+          <p>iPhone, iPad, and iPhone Duo, including the Duo’s book, cover, and laptop folds. A single career can move between those screens.</p>
+        </details>
+      </div>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <p class="lead">Write to us with the form below. We do not publish an email address on this site, which keeps a public inbox from being harvested for spam. Please include an email address so we can reply.</p>
+
+        <!-- GO-LIVE: replace FORM_ID_PLACEHOLDER with the real Formspree form ID.
+             Point that form, in the Formspree dashboard, at Michael's Namecheap Private Email support mailbox.
+             Do not put that mailbox on this page. -->
+        <p class="endpoint-note review-flag"><strong>Placeholder endpoint — not connected yet.</strong> This draft is set to post to Formspree, using the placeholder form ID <code>FORM_ID_PLACEHOLDER</code>. No Formspree account has been created, and submitting the form will not deliver a message until that ID is replaced. See the go-live notes in the project README.</p>
+
+        <form class="form-grid" action="https://formspree.io/f/FORM_ID_PLACEHOLDER" method="POST" accept-charset="UTF-8">
+          <!-- Formspree: send the visitor to our no-JS success page after a good submit. -->
+          <input type="hidden" name="_next" value="https://farhaul.app/thanks.html">
+          <input type="hidden" name="_subject" value="Farhaul website message">
+
+          <div class="form-row-2">
+            <div class="field">
+              <label for="name">Name <span class="hint">(optional)</span></label>
+              <input type="text" id="name" name="name" maxlength="120" autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="email">Email <span class="hint">(so we can reply)</span></label>
+              <input type="email" id="email" name="email" maxlength="200" autocomplete="email" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="topic">Topic</label>
+            <select id="topic" name="topic" required>
+              <option value="" disabled selected>Choose one</option>
+              <option value="Support">Support</option>
+              <option value="Feedback">Feedback</option>
+              <option value="Bug report">Bug report</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required maxlength="8000" rows="8"></textarea>
+          </div>
+
+          <!-- Honeypot. Formspree discards submissions that fill _gotcha. Leave hidden. -->
+          <div class="hp" aria-hidden="true">
+            <label for="company">Company</label>
+            <input type="text" id="company" name="_gotcha" tabindex="-1" autocomplete="off">
+          </div>
+
+          <!-- GO-LIVE: add a free invisible bot check in this slot.
+               Option A — Cloudflare Turnstile (add your site key, then the script below):
+                 <div class="cf-turnstile" data-sitekey="YOUR_TURNSTILE_SITE_KEY"></div>
+                 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+               Option B — enable Formspree’s own CAPTCHA in the Formspree dashboard (no widget markup required on this page).
+               Do not load the Turnstile script until a real site key is in place. -->
+          <div class="captcha-slot" data-status="placeholder">
+            <p><strong>Bot check (to be added):</strong> Reserved slot for Cloudflare Turnstile or Formspree’s own CAPTCHA. No challenge is loaded on this draft, and no site key has been set.</p>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit">Send message</button>
+          </div>
+        </form>
+        <p class="hint" style="color:var(--muted);font-size:0.9rem;margin:0.9rem 0 0;">If the message is sent, you will be taken to a thank-you page. If something goes wrong, you will see an error — use the back button and try again, or open the <a href="form-error.html">form error</a> page for what to do next.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Hehl Holdings LLC</p>
+      <nav aria-label="Footer">
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html" aria-current="page">Support</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

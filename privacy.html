@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Farhaul</title>
+  <meta name="description" content="Farhaul’s privacy policy: no ads, no tracking, no analytics. What stays on your device, and what optional Apple services do.">
+  <meta name="theme-color" content="#0B1220">
+  <link rel="icon" href="images/icon/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/icon/favicon-32.png">
+  <link rel="apple-touch-icon" href="images/icon/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- REMOVE the draft-banner before publishing -->
+  <div class="draft-banner">Draft site — not published. Review only.</div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="index.html">
+        <img src="images/icon/mark.png" width="36" height="36" alt="">
+        <span class="brand-name">Farhaul</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html#features">Features</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="support.html">Support</a>
+      </nav>
+      <span class="store-btn" aria-disabled="true">
+        <span class="eyebrow">App Store</span>
+        <span class="label">Coming soon</span>
+      </span>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="page-hero">
+      <div class="wrap narrow">
+        <h1>Privacy Policy</h1>
+        <p class="meta">Farhaul, published by Hehl Holdings LLC. Last updated 7 December 2026. This page is a draft, pending review before the site goes live.</p>
+      </div>
+    </header>
+
+    <article class="prose wrap narrow">
+      <p>Farhaul is a single-player space-trading game for iPhone, iPad, and iPhone Duo. We built it so you can play without giving us a dossier. This policy describes what the app and this website actually do, based on the current code and privacy manifest.</p>
+
+      <h2>The short version</h2>
+      <p>Hehl Holdings LLC, the developer, does not collect analytics, does not show ads, and does not track you across apps or websites. Farhaul has no third-party advertising or analytics SDKs, and it does not prompt for App Tracking Transparency because it does not track. The app’s privacy manifest declares no collected data types and no tracking.</p>
+      <p>You can play the entire game as a guest. In that mode, everything stays on your device.</p>
+
+      <h2>Play as Guest</h2>
+      <p>Guest saves are stored in the app’s own storage on your device. Nothing is sent to us, or to iCloud, unless you later choose to sign in and upload those saves.</p>
+
+      <h2>Sign in with Apple (optional)</h2>
+      <p>If you sign in, Farhaul asks Apple for an account identifier only. It does not request your name or email address. That identifier is stored in the Keychain on your device so each Apple account’s saves stay separate. We do not use it to profile you or to send you messages.</p>
+
+      <h2>iCloud sync (optional, signed-in players only)</h2>
+      <p>If you sign in and turn on sync, save files go to your own private iCloud database (CloudKit container <code>iCloud.com.hehl.farhaul</code>). A save record holds a game snapshot plus the captain name, day, system name, device name, and timestamps used to resolve conflicts. This is your private database. The developer cannot read it.</p>
+      <p>Signing out stops sync. It does not delete cloud data. To remove Farhaul’s records from iCloud, use Settings &gt; Account &gt; Delete cloud data in the app. The app reports whether that deletion was confirmed. You can also delete individual local saves from Load Game. Settings &gt; Saves &gt; Export writes a save file only to a location you choose.</p>
+
+      <h2>Game Center (optional)</h2>
+      <p>Farhaul can use Apple Game Center for leaderboards and achievements. This is optional and never required to play. The game does not show its own Game Center sign-in screen. If you are already signed in to Game Center on the device, Farhaul may send a handful of score totals (such as net worth, contracts completed, systems visited, and pirates defeated) and achievement progress to Game Center, under your own Game Center account. If you are not signed in, or the device is offline, nothing changes and the game plays the same way.</p>
+      <p>Farhaul does not read or keep your Game Center name or identifier beyond a small on-device record of what it has already reported, so it does not report the same result twice. The developer receives no copy of this data. It is held by Apple.</p>
+
+      <h2>What we do not use</h2>
+      <ul>
+        <li>Advertising, analytics, or crash-reporting SDKs</li>
+        <li>Contacts, location, photos, microphone, or camera</li>
+        <li>The advertising identifier</li>
+      </ul>
+      <p>The app reads UserDefaults only for its own settings (the reason declared in the privacy manifest).</p>
+
+      <h2>App Store privacy label</h2>
+      <p>Our intended App Privacy answer for the current design is <strong>Data Not Collected</strong>. Under Apple’s definitions, a guest save that never leaves the device is not data we collect. Sign in with Apple’s identifier and iCloud data in your private database are used only to run the app for you, and Game Center data is held by Apple. We will re-check this against Apple’s current guidance before submitting the app.</p>
+      <p class="review-flag"><strong>Needs review:</strong> Confirm the App Privacy label at submission time. Apple’s guidance can change, and this draft should not be treated as legal advice.</p>
+
+      <h2>This website</h2>
+      <p>The Farhaul website is a static site. It does not set cookies, does not embed analytics or advertising, and does not load social or tracking pixels.</p>
+      <p>If you send a message through the <a href="support.html#contact">support form</a>, the name you choose to give (if any), your email address, the topic, and your message are passed to our form provider so we can read your message and reply. We use that information only to respond to you. We do not add you to a mailing list.</p>
+      <p>Once a bot check is enabled on that form (Cloudflare Turnstile, or the form provider’s own CAPTCHA), that provider will process a short challenge in your browser to reduce spam. It is not used for advertising.</p>
+      <p class="review-flag"><strong>Needs review:</strong> Name the form provider in this policy after the account is created (Formspree is the planned provider) and add that provider’s own privacy policy link. If Turnstile is used, mention Cloudflare here as well.</p>
+
+      <h2>Children</h2>
+      <p>Farhaul is a single-player trading game and is not directed at children. We do not knowingly collect personal information from children. The support form should only be used by someone who can be contacted at the email address they provide.</p>
+      <p class="review-flag"><strong>Needs review:</strong> Confirm the App Store age rating and whether any extra children’s-privacy wording is required before launch. This is not legal advice.</p>
+
+      <h2>Changes</h2>
+      <p>If this policy changes, we will update this page and the date above.</p>
+
+      <h2>How to reach us</h2>
+      <p>Questions about this policy, or requests related to your information, can be sent with the <a href="support.html#contact">contact form on the Support page</a>. We do not publish an email address on this site.</p>
+      <p class="review-flag"><strong>Needs review:</strong> Confirm that Hehl Holdings LLC is the correct legal name of the publisher, and the effective date, before this policy goes live.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Hehl Holdings LLC</p>
+      <nav aria-label="Footer">
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
