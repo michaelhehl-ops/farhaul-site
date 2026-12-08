@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy — Farhaul</title>
-  <meta name="description" content="Farhaul’s privacy policy: no ads, no tracking, no analytics. What stays on your device, and what optional Apple services do.">
+  <meta name="description" content="Farhaul’s privacy policy: no ads, no tracking, no analytics. What stays on your device, what optional Apple services do, and the anonymous crash reports the game sends so we can fix bugs.">
   <meta name="theme-color" content="#0B1220">
   <link rel="icon" href="images/icon/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="images/icon/favicon-32.png">
@@ -35,7 +35,7 @@
     <header class="page-hero">
       <div class="wrap narrow">
         <h1>Privacy Policy</h1>
-        <p class="meta">Farhaul, published by Hehl Holdings LLC. Last updated 7 December 2026.</p>
+        <p class="meta">Farhaul, published by Hehl Holdings LLC. Last updated 8 December 2026.</p>
       </div>
     </header>
 
@@ -43,7 +43,7 @@
       <p>Farhaul is a single-player space-trading game for iPhone and iPad, optimized for iPhone Duo. We built it so you can play without giving us a dossier. This policy describes what the app and this website actually do, based on the current code and privacy manifest.</p>
 
       <h2>The short version</h2>
-      <p>Hehl Holdings LLC, the developer, does not collect analytics, does not show ads, and does not track you across apps or websites. Farhaul has no third-party advertising or analytics SDKs, and it does not prompt for App Tracking Transparency because it does not track. The app’s privacy manifest declares no collected data types and no tracking.</p>
+      <p>Hehl Holdings LLC, the developer, does not collect analytics, does not show ads, and does not track you across apps or websites. Farhaul has no third-party advertising or analytics SDKs, and it does not prompt for App Tracking Transparency because it does not track. The only data the app sends to us is an anonymous crash report if the game closes unexpectedly (see <a href="#crash-reports">Crash reports</a>), which is not linked to you and which you can turn off. The app’s privacy manifest declares that one data type (Crash Data, not linked to you, not used for tracking) and nothing else.</p>
       <p>You can play the entire game as a guest. In that mode, everything stays on your device.</p>
 
       <h2>Play as Guest</h2>
@@ -60,16 +60,26 @@
       <p>Farhaul can use Apple Game Center for leaderboards and achievements. This is optional and never required to play. The game does not show its own Game Center sign-in screen. If you are already signed in to Game Center on the device, Farhaul may send a handful of score totals (such as net worth, contracts completed, systems visited, and pirates defeated) and achievement progress to Game Center, under your own Game Center account. If you are not signed in, or the device is offline, nothing changes and the game plays the same way.</p>
       <p>Farhaul does not read or keep your Game Center name or identifier beyond a small on-device record of what it has already reported, so it does not report the same result twice. The developer receives no copy of this data. It is held by Apple.</p>
 
+      <h2 id="crash-reports">Crash reports (automatic, anonymous, optional)</h2>
+      <p>If Farhaul closes unexpectedly, the game automatically sends Apple’s crash report to us in the background, with no pop-up, so we can find and fix the bug. We use it for nothing else.</p>
+      <ul>
+        <li><strong>What is in it:</strong> the technical crash details that iOS records (which part of the program failed and when), plus the app version and build number, your iOS version, and your device’s hardware model (for example “iPhone17,2”).</li>
+        <li><strong>What is not in it:</strong> your name, email address, Apple or Game Center identifier, captain name, save data, device name, location, or advertising identifier. It is not linked to you and it is never used to track you.</li>
+        <li><strong>Where it goes:</strong> to a small service run by Hehl Holdings LLC and hosted with Render (render.com), which stores the report. We do not store your IP address with it, we set no cookies, we do not sell or share reports, and we keep them for 90 days at most.</li>
+        <li><strong>If you are offline:</strong> the report waits on your device and is sent later, or deleted after three days.</li>
+        <li><strong>Your choice:</strong> in the app, go to Settings &gt; Help and turn off <em>Share crash reports</em>. Nothing is sent after that, and anything waiting is deleted. The game plays exactly the same either way.</li>
+      </ul>
+
       <h2>What we do not use</h2>
       <ul>
-        <li>Advertising, analytics, or crash-reporting SDKs</li>
+        <li>Third-party advertising, analytics, or crash-reporting SDKs (crash reports use Apple’s own MetricKit framework)</li>
         <li>Contacts, location, photos, microphone, or camera</li>
         <li>The advertising identifier</li>
       </ul>
       <p>The app reads UserDefaults only for its own settings (the reason declared in the privacy manifest).</p>
 
       <h2>App Store privacy label</h2>
-      <p>Our intended App Privacy answer for the current design is <strong>Data Not Collected</strong>. Under Apple’s definitions, a guest save that never leaves the device is not data we collect. Sign in with Apple’s identifier and iCloud data in your private database are used only to run the app for you, and Game Center data is held by Apple. We will re-check this against Apple’s current guidance when the app is submitted to the App Store.</p>
+      <p>Our App Privacy answer is <strong>Diagnostics &gt; Crash Data</strong>: collected, <strong>not linked to you</strong>, <strong>not used for tracking</strong>, and used only for app functionality (fixing crashes). Nothing else is collected. Under Apple’s definitions, a guest save that never leaves the device is not data we collect, Sign in with Apple’s identifier and iCloud data in your private database are used only to run the app for you, and Game Center data is held by Apple. We will re-check this against Apple’s current guidance when the app is submitted to the App Store.</p>
 
       <h2>This website</h2>
       <p>The Farhaul website is a static site. It does not set cookies, does not embed analytics or advertising, and does not load social or tracking pixels.</p>
