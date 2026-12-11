@@ -767,3 +767,12 @@ section h2 {
     gap: 0.95rem;
   }
 }
+
+/* Picture wrappers added for WebP images should not change layout */
+picture { display: contents; }
+
+/* Home page Q&A: keep the questions readable in a narrower column */
+.faq-home { max-width: 48rem; }
+
+/* Keep section headings clear of the sticky header when jumping to #features or #faq */
+section[id] { scroll-margin-top: calc(var(--header-h) + 0.75rem); }

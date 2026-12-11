@@ -1,0 +1,6 @@
+# Farhaul — https://farhaul.app
+# All crawlers are welcome, including search engines and AI crawlers.
+User-agent: *
+Allow: /
+
+Sitemap: https://farhaul.app/sitemap.xml

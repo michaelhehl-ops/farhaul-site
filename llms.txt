@@ -1,0 +1,27 @@
+# Farhaul
+
+> Farhaul is a free, ad-free, single-player space-trading RPG for iPhone and iPad, optimized for iPhone Duo. It is published by Hehl Holdings LLC and is coming soon to the App Store.
+
+Tagline: Haul hard. Run lean. Retire legendary.
+
+## What Farhaul is
+
+- Trade, haul contracts, and follow stories across a 120-system galaxy, with four factions and twelve ships.
+- Prices shift with time and distance. Contracts carry passengers, freight, or a bounty, and most have a deadline.
+- Twelve story chains. Jumps between systems can bring encounters such as pirates, patrols, merchants, and distress calls, and the risk is shown before you commit.
+- Your standing, warrants, and legal record follow you; you can retire to an estate when the numbers add up.
+
+## Key facts
+
+- Price: free to play. No energy timers, no paywalls.
+- Ads: none. Farhaul does not show advertisements and does not track you.
+- Devices: iPhone and iPad. Optimized for iPhone Duo.
+- Offline: plays fully offline.
+- Account: not required. You can play as a guest with saves that stay on the device. Sign in with Apple is optional and only for private iCloud sync. Game Center is optional and only for leaderboards and achievements.
+- Availability: coming soon to the App Store.
+
+## Pages
+
+- [Home](https://farhaul.app/): overview, features, factions, ships, screenshots, and questions about Farhaul.
+- [Support](https://farhaul.app/support.html): how contracts, faction colors, and jumps work, and a contact form.
+- [Privacy policy](https://farhaul.app/privacy.html): no ads, no tracking, no analytics; anonymous crash reports that can be turned off.
