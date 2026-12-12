@@ -545,11 +545,13 @@ section h2 {
   align-items: center;
   justify-content: space-between;
 }
-.site-footer nav { display: flex; gap: 1rem; }
+.site-footer nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; }
+/* Footer social links stay together as one group, wrapping to their own line as a unit on narrow phones */
+.site-footer .social-icons { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; }
 .site-footer a { color: var(--muted); text-decoration: none; }
 .site-footer a:hover { color: var(--text); }
 
-/* —— Facebook link (header icon, footer icon + label) —— */
+/* —— Social links: Facebook, Instagram, YouTube (header icons, footer icon + label) —— */
 .social-link {
   display: inline-flex;
   align-items: center;
@@ -562,8 +564,14 @@ section h2 {
   min-width: 28px;
   min-height: 28px;
   padding: 0;
-  margin-left: 0.15rem;
   transition: color 0.15s ease;
+}
+/* The three header icons sit in one group, spaced tighter than the text links */
+.nav .social-icons {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-left: 0.15rem;
 }
 .nav .social-link--icon svg { width: 19px; height: 19px; }
 .site-footer .social-link svg { width: 16px; height: 16px; }
@@ -622,7 +630,9 @@ section h2 {
     flex-wrap: nowrap;
   }
   .site-header .store-btn { grid-area: cta; }
-  .nav .social-link--icon { margin-left: auto; }
+  .nav .social-icons { margin-left: auto; gap: 0.2rem; }
+  /* Phones: slightly tighter gaps between the menu links so the icons fit beside them */
+  .nav { gap: 0.9rem; }
   .ship-scroller { grid-auto-columns: 42%; }
 }
 
@@ -638,6 +648,39 @@ section h2 {
       linear-gradient(90deg, rgba(11, 18, 32, 0.7) 0%, rgba(11, 18, 32, 0.35) 100%);
   }
   .hero-copy { padding: 3.5rem var(--pad) 2.4rem; }
+}
+
+/* Home header has an extra FAQ link: between 640px and 689px the single-row header
+   cannot fit the brand, four links, three social icons and the App Store pill,
+   so it uses the tidy two-row phone layout in that range. */
+@media (min-width: 640px) and (max-width: 689px) {
+  body.home .site-header .bar {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "brand cta"
+      "nav nav";
+    align-items: center;
+    row-gap: 0.4rem;
+  }
+  body.home .brand { grid-area: brand; }
+  body.home .nav {
+    grid-area: nav;
+    margin-left: 0;
+    justify-content: flex-start;
+    gap: 1.15rem;
+    flex-wrap: nowrap;
+  }
+  body.home .site-header .store-btn { grid-area: cta; }
+  body.home .nav .social-icons { margin-left: auto; }
+}
+
+/* Small phones (under 360px): tighten the home menu row so the four links and
+   three social icons fit without spilling past the edge. */
+@media (max-width: 359px) {
+  body.home .nav { gap: 0.6rem; }
+  body.home .nav .social-icons { gap: 0; }
+  body.home .nav .social-link--icon { min-width: 25px; }
 }
 
 /* 404 */
