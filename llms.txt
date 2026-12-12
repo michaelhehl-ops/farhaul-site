@@ -9,7 +9,9 @@ Tagline: Haul hard. Run lean. Retire legendary.
 - Trade, haul contracts, and follow stories across a 120-system galaxy, with four factions and twelve ships.
 - Prices shift with time and distance. Contracts carry passengers, freight, or a bounty, and most have a deadline.
 - Twelve story chains. Jumps between systems can bring encounters such as pirates, patrols, merchants, and distress calls, and the risk is shown before you commit.
-- Your standing, warrants, and legal record follow you; you can retire to an estate when the numbers add up.
+- Your standing, warrants, and legal record follow you. New careers choose a difficulty and retirement tier: Relaxed retires to an estate at 1 million credits, Standard at 4 million, and Veteran at 7 million.
+- Frontier Outposts (optional): buy one frontier land deed per career, build a warehouse, silo, and factory, assign up to four mining trucks, and haul ore or military modules to sell. Military modules follow each port's law.
+- 15 milestones, tracked offline in Captain → Milestones with live progress bars. Game Center achievements are optional.
 
 ## Key facts
 
