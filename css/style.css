@@ -549,6 +549,27 @@ section h2 {
 .site-footer a { color: var(--muted); text-decoration: none; }
 .site-footer a:hover { color: var(--text); }
 
+/* —— Facebook link (header icon, footer icon + label) —— */
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.social-link svg { display: block; width: 18px; height: 18px; flex: 0 0 auto; }
+.nav .social-link--icon {
+  align-self: center;
+  justify-content: center;
+  min-width: 28px;
+  min-height: 28px;
+  padding: 0;
+  margin-left: 0.15rem;
+  transition: color 0.15s ease;
+}
+.nav .social-link--icon svg { width: 19px; height: 19px; }
+.site-footer .social-link svg { width: 16px; height: 16px; }
+.site-footer nav { align-items: center; }
+.site-footer a.social-link:hover { color: var(--text); }
+
 /* —— Responsive —— */
 @media (min-width: 640px) {
   .promise-strip { grid-template-columns: repeat(3, 1fr); }
@@ -601,6 +622,7 @@ section h2 {
     flex-wrap: nowrap;
   }
   .site-header .store-btn { grid-area: cta; }
+  .nav .social-link--icon { margin-left: auto; }
   .ship-scroller { grid-auto-columns: 42%; }
 }
 
