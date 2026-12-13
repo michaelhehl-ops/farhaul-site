@@ -551,7 +551,7 @@ section h2 {
 .site-footer a { color: var(--muted); text-decoration: none; }
 .site-footer a:hover { color: var(--text); }
 
-/* —— Social links: Facebook, Instagram, YouTube (header icons, footer icon + label) —— */
+/* —— Social links: Facebook, Instagram, YouTube, TikTok (header icons, footer icon + label) —— */
 .social-link {
   display: inline-flex;
   align-items: center;
@@ -566,7 +566,7 @@ section h2 {
   padding: 0;
   transition: color 0.15s ease;
 }
-/* The three header icons sit in one group, spaced tighter than the text links */
+/* The header icons sit in one group, spaced tighter than the text links */
 .nav .social-icons {
   display: inline-flex;
   align-items: center;
@@ -650,10 +650,33 @@ section h2 {
   .hero-copy { padding: 3.5rem var(--pad) 2.4rem; }
 }
 
-/* Home header has an extra FAQ link: between 640px and 689px the single-row header
-   cannot fit the brand, four links, three social icons and the App Store pill,
-   so it uses the tidy two-row phone layout in that range. */
-@media (min-width: 640px) and (max-width: 689px) {
+/* Small tablets: with four social icons the single-row header cannot fit.
+   Every page uses the tidy two-row phone layout from 640px to 679px, and the home
+   page (which has an extra FAQ link) keeps it up to 729px. */
+@media (min-width: 640px) and (max-width: 679px) {
+  .site-header .bar {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "brand cta"
+      "nav nav";
+    align-items: center;
+    row-gap: 0.4rem;
+  }
+  .brand { grid-area: brand; }
+  .nav {
+    grid-area: nav;
+    margin-left: 0;
+    justify-content: flex-start;
+    gap: 1.15rem;
+    flex-wrap: nowrap;
+  }
+  .site-header .store-btn { grid-area: cta; }
+  .nav .social-icons { margin-left: auto; }
+}
+
+/* Home only, 680px to 729px: same two-row layout as above. */
+@media (min-width: 680px) and (max-width: 729px) {
   body.home .site-header .bar {
     display: grid;
     grid-template-columns: 1fr auto;
@@ -675,12 +698,30 @@ section h2 {
   body.home .nav .social-icons { margin-left: auto; }
 }
 
-/* Small phones (under 360px): tighten the home menu row so the four links and
-   three social icons fit without spilling past the edge. */
+/* Narrow phones: four links (home) or three links plus four social icons do not fit
+   on one menu row, so the icon group drops to its own line, right-aligned under the
+   App Store pill. Home needs this below 390px; the other pages below 360px. */
+@media (max-width: 389px) {
+  body.home .nav { flex-wrap: wrap; row-gap: 0.35rem; }
+  body.home .nav .social-icons { flex-basis: 100%; justify-content: flex-end; margin-left: 0; }
+}
 @media (max-width: 359px) {
-  body.home .nav { gap: 0.6rem; }
-  body.home .nav .social-icons { gap: 0; }
-  body.home .nav .social-link--icon { min-width: 25px; }
+  .nav { flex-wrap: wrap; row-gap: 0.35rem; }
+  .nav .social-icons { flex-basis: 100%; justify-content: flex-end; margin-left: 0; }
+}
+
+/* Phones: when the footer cannot fit everything on one line, the social group takes
+   its own line below Privacy and Support. */
+@media (max-width: 529px) {
+  .site-footer .social-icons { flex-basis: 100%; }
+}
+/* Narrow phones: footer social links form a tidy 2 x 2 grid instead of leaving TikTok alone on a line */
+@media (max-width: 413px) {
+  .site-footer .social-icons {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    gap: 0.45rem 1.4rem;
+  }
 }
 
 /* 404 */
