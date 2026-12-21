@@ -517,7 +517,7 @@ section h2 {
 }
 .page-hero .meta { color: var(--muted); margin: 0; font-size: 0.95rem; }
 
-.prose { padding: 2.25rem 0 3.5rem; }
+.prose { padding: 2.25rem var(--pad) 3.5rem; }
 .prose h2 {
   font-size: 1.28rem;
   margin: 2rem 0 0.6rem;
