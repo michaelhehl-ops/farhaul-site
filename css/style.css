@@ -121,7 +121,7 @@ a:hover { color: #7ee0e7; }
   flex-wrap: wrap;
   justify-content: flex-end;
 }
-.site-header .store-btn { flex: 0 0 auto; }
+.site-header .store-badge { flex: 0 0 auto; }
 .nav a {
   color: var(--muted);
   text-decoration: none;
@@ -131,73 +131,37 @@ a:hover { color: #7ee0e7; }
 }
 .nav a:hover, .nav a[aria-current="page"] { color: var(--text); }
 
-.store-btn {
-  display: inline-flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: center;
-  background: var(--panel-raised);
-  color: var(--text);
-  border: 1px solid var(--stroke-strong);
-  border-radius: 12px;
-  padding: 0.4rem 0.85rem 0.45rem;
-  line-height: 1.15;
-  text-decoration: none;
-  cursor: pointer;
-  min-height: 44px;
-}
-a.store-btn,
-a.store-btn:hover { color: var(--text); }
-a.store-btn:hover { border-color: var(--amber); }
-a.store-btn.is-cta,
-a.store-btn.is-cta:hover { color: var(--ink); }
-.store-btn .eyebrow {
-  font-size: 0.62rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--muted);
-  font-weight: 600;
-}
-.store-btn .label {
-  font-size: 0.92rem;
-  font-weight: 700;
-  color: var(--amber);
-}
-.store-btn.is-cta {
-  background: var(--amber);
-  border-color: var(--amber);
-  color: var(--ink);
-}
-.store-btn.is-cta .eyebrow { color: rgba(26, 18, 8, 0.7); }
-.store-btn.is-cta .label { color: var(--ink); }
-a.store-btn.is-cta:hover {
-  background: var(--amber-hover);
-  border-color: var(--amber-hover);
-  color: var(--ink);
-}
 .store-badge {
-  flex-direction: row;
+  display: inline-flex;
   align-items: center;
-  gap: 0.7rem;
-  padding: 0.55rem 1rem 0.58rem;
-  min-height: 52px;
+  justify-content: center;
+  line-height: 0;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: filter 0.15s ease;
 }
-.store-badge .store-icon { display: block; flex: 0 0 auto; }
-.store-badge .store-copy {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
+.store-badge img {
+  display: block;
+  width: 120px;
+  height: 40px;
 }
-.store-badge .label { font-size: 1.12rem; letter-spacing: 0.01em; }
-.download-band { padding-bottom: 3.5rem; }
-.download-inner {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1.25rem 1.75rem;
+.store-badge:hover {
+  filter: brightness(1.18);
+  box-shadow: 0 0 0 2px rgba(242, 168, 59, 0.7);
 }
-.download-inner .section-lede { margin-bottom: 0; }
+.store-badge:hover img { filter: none; }
+.store-badge:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 3px;
+}
+.store-badge--hero img {
+  width: 162px;
+  height: 54px;
+}
+.store-badge--close img {
+  width: 150px;
+  height: 50px;
+}
 
 /* —— Page frame —— */
 main { flex: 1 0 auto; }
@@ -517,7 +481,11 @@ section h2 {
 }
 .page-hero .meta { color: var(--muted); margin: 0; font-size: 0.95rem; }
 
-.prose { padding: 2.25rem var(--pad) 3.5rem; }
+.prose { padding: 2.25rem 0 3.5rem; }
+.wrap.prose {
+  padding-left: var(--pad);
+  padding-right: var(--pad);
+}
 .prose h2 {
   font-size: 1.28rem;
   margin: 2rem 0 0.6rem;
@@ -544,15 +512,11 @@ section h2 {
   font-weight: 650;
   padding: 0.95rem 1.1rem;
   list-style: none;
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 0.75rem;
 }
 .faq summary::-webkit-details-marker { display: none; }
 .faq summary::after {
   content: "+";
-  flex: 0 0 auto;
+  float: right;
   color: var(--amber);
   font-weight: 700;
   font-size: 1.15rem;
@@ -580,6 +544,13 @@ section h2 {
   gap: 0.6rem 1.4rem;
   align-items: center;
   justify-content: space-between;
+}
+.site-footer .legal-note {
+  flex-basis: 100%;
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.45;
 }
 .site-footer nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; }
 /* Footer social links stay together as one group, wrapping to their own line as a unit on narrow phones */
@@ -665,7 +636,7 @@ section h2 {
     gap: 1.15rem;
     flex-wrap: nowrap;
   }
-  .site-header .store-btn { grid-area: cta; }
+  .site-header .store-badge { grid-area: cta; }
   .nav .social-icons { margin-left: auto; gap: 0.2rem; }
   /* Phones: slightly tighter gaps between the menu links so the icons fit beside them */
   .nav { gap: 0.9rem; }
@@ -675,7 +646,6 @@ section h2 {
 @media (max-width: 479px) {
   .nav a { font-size: 0.88rem; }
   .brand-name { font-size: 0.9rem; }
-  .store-btn { padding: 0.32rem 0.65rem; }
   .hero { min-height: 36rem; }
   /* Stronger veil so hero type stays readable over the ship on a narrow screen */
   .hero-art::after {
@@ -707,7 +677,7 @@ section h2 {
     gap: 1.15rem;
     flex-wrap: nowrap;
   }
-  .site-header .store-btn { grid-area: cta; }
+  .site-header .store-badge { grid-area: cta; }
   .nav .social-icons { margin-left: auto; }
 }
 
@@ -730,18 +700,18 @@ section h2 {
     gap: 1.15rem;
     flex-wrap: nowrap;
   }
-  body.home .site-header .store-btn { grid-area: cta; }
+  body.home .site-header .store-badge { grid-area: cta; }
   body.home .nav .social-icons { margin-left: auto; }
 }
 
 /* Narrow phones: four links (home) or three links plus four social icons do not fit
    on one menu row, so the icon group drops to its own line, right-aligned under the
-   App Store pill. Home needs this at 414px and below; the other pages at 390px and below. */
-@media (max-width: 414px) {
+   App Store badge. Home needs this through 429px; the other pages below 360px. */
+@media (max-width: 429px) {
   body.home .nav { flex-wrap: wrap; row-gap: 0.35rem; }
   body.home .nav .social-icons { flex-basis: 100%; justify-content: flex-end; margin-left: 0; }
 }
-@media (max-width: 390px) {
+@media (max-width: 359px) {
   .nav { flex-wrap: wrap; row-gap: 0.35rem; }
   .nav .social-icons { flex-basis: 100%; justify-content: flex-end; margin-left: 0; }
 }
@@ -919,6 +889,22 @@ picture { display: contents; }
 
 /* Home page Q&A: keep the questions readable in a narrower column */
 .faq-home { max-width: 48rem; }
+
+/* Closing download call to action */
+.download-band {
+  text-align: center;
+}
+.download-band .wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.download-band h2 { margin-bottom: 0.55rem; }
+.download-band .section-lede {
+  margin-bottom: 1.35rem;
+  max-width: 34rem;
+}
+.download-band .store-badge { margin-bottom: 0.35rem; }
 
 /* Keep section headings clear of the sticky header when jumping to #features or #faq */
 section[id] { scroll-margin-top: calc(var(--header-h) + 0.75rem); }
