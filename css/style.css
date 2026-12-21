@@ -544,11 +544,15 @@ section h2 {
   font-weight: 650;
   padding: 0.95rem 1.1rem;
   list-style: none;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
 }
 .faq summary::-webkit-details-marker { display: none; }
 .faq summary::after {
   content: "+";
-  float: right;
+  flex: 0 0 auto;
   color: var(--amber);
   font-weight: 700;
   font-size: 1.15rem;
@@ -732,12 +736,12 @@ section h2 {
 
 /* Narrow phones: four links (home) or three links plus four social icons do not fit
    on one menu row, so the icon group drops to its own line, right-aligned under the
-   App Store pill. Home needs this below 390px; the other pages below 360px. */
-@media (max-width: 389px) {
+   App Store pill. Home needs this at 414px and below; the other pages at 390px and below. */
+@media (max-width: 414px) {
   body.home .nav { flex-wrap: wrap; row-gap: 0.35rem; }
   body.home .nav .social-icons { flex-basis: 100%; justify-content: flex-end; margin-left: 0; }
 }
-@media (max-width: 359px) {
+@media (max-width: 390px) {
   .nav { flex-wrap: wrap; row-gap: 0.35rem; }
   .nav .social-icons { flex-basis: 100%; justify-content: flex-end; margin-left: 0; }
 }
