@@ -143,10 +143,14 @@ a:hover { color: #7ee0e7; }
   padding: 0.4rem 0.85rem 0.45rem;
   line-height: 1.15;
   text-decoration: none;
-  cursor: default;
-  user-select: none;
+  cursor: pointer;
   min-height: 44px;
 }
+a.store-btn,
+a.store-btn:hover { color: var(--text); }
+a.store-btn:hover { border-color: var(--amber); }
+a.store-btn.is-cta,
+a.store-btn.is-cta:hover { color: var(--ink); }
 .store-btn .eyebrow {
   font-size: 0.62rem;
   letter-spacing: 0.08em;
@@ -166,6 +170,34 @@ a:hover { color: #7ee0e7; }
 }
 .store-btn.is-cta .eyebrow { color: rgba(26, 18, 8, 0.7); }
 .store-btn.is-cta .label { color: var(--ink); }
+a.store-btn.is-cta:hover {
+  background: var(--amber-hover);
+  border-color: var(--amber-hover);
+  color: var(--ink);
+}
+.store-badge {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.55rem 1rem 0.58rem;
+  min-height: 52px;
+}
+.store-badge .store-icon { display: block; flex: 0 0 auto; }
+.store-badge .store-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.store-badge .label { font-size: 1.12rem; letter-spacing: 0.01em; }
+.download-band { padding-bottom: 3.5rem; }
+.download-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem 1.75rem;
+}
+.download-inner .section-lede { margin-bottom: 0; }
 
 /* —— Page frame —— */
 main { flex: 1 0 auto; }
