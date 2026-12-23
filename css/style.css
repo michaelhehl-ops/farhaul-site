@@ -961,5 +961,6 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 0.75rem); }
   list-style: none;
 }
 .related-pages a { font-weight: 550; }
+#guides .related-pages { margin-top: 0; }
 body.landing .faq { max-width: 48rem; }
 body.landing .gallery { margin-top: 0.4rem; }

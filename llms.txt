@@ -31,6 +31,11 @@ Tagline: Haul hard. Run lean. Retire legendary.
 - [Home](https://farhaul.app/): overview, features, factions, ships, screenshots, App Store download, and questions about Farhaul.
 - [Support](https://farhaul.app/support.html): how contracts, faction colors, and jumps work, and a contact form.
 - [Privacy policy](https://farhaul.app/privacy.html): no ads, no tracking, no analytics; anonymous crash reports that can be turned off.
+- [Space-trading RPG](https://farhaul.app/space-trading-rpg.html): trading, contracts, factions, encounters, ships, and retirement across 120 systems.
+- [Offline single-player games](https://farhaul.app/offline-single-player-games.html): plays fully offline, single-player, and needs no account.
+- [Free iPhone games with no ads](https://farhaul.app/free-iphone-games-no-ads.html): free to play, with no ads, no energy timers, and no paywalls.
+- [iPhone Duo games](https://farhaul.app/iphone-duo-games.html): optimized for iPhone Duo, and also runs on iPhone and iPad.
+- [Frontier outposts](https://farhaul.app/frontier-outposts.html): optional land deed, mining trucks, storage, and hauling ore or military modules.
 
 ## Social
 
