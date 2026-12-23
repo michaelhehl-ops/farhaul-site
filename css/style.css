@@ -908,3 +908,58 @@ picture { display: contents; }
 
 /* Keep section headings clear of the sticky header when jumping to #features or #faq */
 section[id] { scroll-margin-top: calc(var(--header-h) + 0.75rem); }
+
+/* —— Preview landing pages —— */
+.landing-hero {
+  padding: 2.6rem 0 1.6rem;
+  border-bottom: 1px solid var(--stroke);
+  background:
+    radial-gradient(ellipse at 10% 0%, rgba(64, 209, 219, 0.08), transparent 50%),
+    radial-gradient(ellipse at 90% 0%, rgba(242, 168, 59, 0.07), transparent 45%);
+}
+.landing-hero .kicker {
+  color: var(--amber);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin: 0 0 0.75rem;
+}
+.landing-hero h1 {
+  font-size: clamp(1.8rem, 4vw, 2.55rem);
+  letter-spacing: -0.02em;
+  margin: 0 0 0.85rem;
+  max-width: 18em;
+}
+.landing-answer {
+  color: var(--text);
+  font-size: 1.12rem;
+  line-height: 1.55;
+  margin: 0 0 1.25rem;
+  max-width: 40rem;
+}
+.landing-hero .hero-actions { margin-bottom: 0.85rem; }
+.landing-hero .platforms { max-width: 40rem; }
+.landing-copy { padding: 2.25rem 0 1rem; }
+.landing-copy h2 {
+  font-size: 1.28rem;
+  margin: 2rem 0 0.6rem;
+  letter-spacing: -0.015em;
+}
+.landing-copy h2:first-child { margin-top: 0; }
+.landing-copy p, .landing-copy li { color: var(--text); }
+.landing-copy p { margin: 0 0 0.9rem; max-width: 44rem; }
+.landing-copy ul { margin: 0 0 1rem; padding-left: 1.2rem; max-width: 44rem; }
+.landing-copy li { margin: 0 0 0.4rem; }
+.landing-copy li::marker { color: var(--amber); }
+.related-pages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem 1.1rem;
+  margin: 0.4rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.related-pages a { font-weight: 550; }
+body.landing .faq { max-width: 48rem; }
+body.landing .gallery { margin-top: 0.4rem; }
