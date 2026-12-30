@@ -1,6 +1,8 @@
 # Farhaul — https://farhaul.app
 # All crawlers are welcome, including search engines and AI crawlers.
+# /go/ holds short ad redirect URLs and is kept out of search indexes.
 User-agent: *
 Allow: /
+Disallow: /go/
 
 Sitemap: https://farhaul.app/sitemap.xml
