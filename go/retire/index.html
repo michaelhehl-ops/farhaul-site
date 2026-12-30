@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Farhaul</title>
+  <meta name="theme-color" content="#0B1220">
+  <link rel="icon" href="/images/icon/favicon.ico" sizes="any">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-069CDJ8X2Z"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-069CDJ8X2Z');
+  </script>
+  <script>
+  (function () {
+    var campaign = 'retire';
+    var destBase = 'https://apps.apple.com/app/apple-store/id6843792846?pt=127145485&ct=jan_retire&mt=8';
+    var dest = destBase;
+    try {
+      var url = new URL(destBase);
+      var incoming = new URLSearchParams(window.location.search);
+      incoming.forEach(function (value, key) {
+        if (!url.searchParams.has(key)) url.searchParams.append(key, value);
+      });
+      dest = url.toString();
+    } catch (err) {}
+
+    var redirected = false;
+    function go() {
+      if (redirected) return;
+      redirected = true;
+      window.location.replace(dest);
+    }
+
+    var timeoutMs = 300;
+    window.setTimeout(go, timeoutMs);
+    try {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'ad_redirect', {
+          campaign: campaign,
+          transport_type: 'beacon',
+          event_callback: go,
+          event_timeout: timeoutMs
+        });
+      } else {
+        go();
+      }
+    } catch (err) {
+      go();
+    }
+  })();
+  </script>
+  <meta http-equiv="refresh" content="1;url=https://apps.apple.com/app/apple-store/id6843792846?pt=127145485&amp;ct=jan_retire&amp;mt=8">
+  <style>
+    html, body { margin: 0; background: #0b1220; color: #e8edf5; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", sans-serif; }
+    main { padding: 2rem 1.25rem; }
+    a { color: #40d1db; }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a id="continue" href="https://apps.apple.com/app/apple-store/id6843792846?pt=127145485&amp;ct=jan_retire&amp;mt=8">Continue to the App Store</a></p>
+  </main>
+  <script>
+  (function () {
+    var a = document.getElementById('continue');
+    if (!a) return;
+    try {
+      var url = new URL(a.href);
+      var incoming = new URLSearchParams(window.location.search);
+      incoming.forEach(function (value, key) {
+        if (!url.searchParams.has(key)) url.searchParams.append(key, value);
+      });
+      a.href = url.toString();
+    } catch (err) {}
+  })();
+  </script>
+</body>
+</html>
