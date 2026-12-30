@@ -37,6 +37,14 @@ Tagline: Haul hard. Run lean. Retire legendary.
 - [iPhone Duo games](https://farhaul.app/iphone-duo-games.html): optimized for iPhone Duo, and also runs on iPhone and iPad.
 - [Frontier outposts](https://farhaul.app/frontier-outposts.html): optional land deed, mining trucks, storage, and hauling ore or military modules.
 
+## Updates and development log
+
+- [Farhaul updates](https://farhaul.app/updates/): upcoming and recent Farhaul updates.
+- [Farhaul 1.1](https://farhaul.app/updates/1-1/): coming soon, with outpost upgrades and defenses, harder late-game combat, bigger contracts, new free story chains, and cargo jettisoning.
+- [Captain's log](https://farhaul.app/log/): development notes and release news.
+- [Captain's log: Farhaul 1.1 is coming soon](https://farhaul.app/log/1-1-coming/): a short note about the upcoming update.
+- [Captain's log: Farhaul 1.0.2](https://farhaul.app/log/1-0-2/): outpost and iPhone Duo fixes in 1.0.2, plus the map changes from 1.0.1.
+
 ## Social
 
 - [Facebook](https://www.facebook.com/farhaul)
