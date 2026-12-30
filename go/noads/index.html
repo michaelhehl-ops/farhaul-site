@@ -7,6 +7,24 @@
   <title>Farhaul</title>
   <meta name="theme-color" content="#0B1220">
   <link rel="icon" href="/images/icon/favicon.ico" sizes="any">
+  <!-- Facebook Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1711224800455930');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+         src="https://www.facebook.com/tr?id=1711224800455930&ev=PageView&noscript=1"/>
+  </noscript>
+  <!-- End Facebook Pixel Code -->
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-069CDJ8X2Z"></script>
   <script>
@@ -37,21 +55,16 @@
     }
 
     var timeoutMs = 300;
+    // Give the Meta pixel time to send its PageView before leaving.
     window.setTimeout(go, timeoutMs);
     try {
       if (typeof window.gtag === 'function') {
         window.gtag('event', 'ad_redirect', {
           campaign: campaign,
-          transport_type: 'beacon',
-          event_callback: go,
-          event_timeout: timeoutMs
+          transport_type: 'beacon'
         });
-      } else {
-        go();
       }
-    } catch (err) {
-      go();
-    }
+    } catch (err) {}
   })();
   </script>
   <meta http-equiv="refresh" content="1;url=https://apps.apple.com/app/apple-store/id6843792846?pt=127145485&amp;ct=jan_noads&amp;mt=8">
