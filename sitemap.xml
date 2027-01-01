@@ -32,4 +32,24 @@
     <loc>https://farhaul.app/frontier-outposts.html</loc>
     <lastmod>2026-12-23</lastmod>
   </url>
+  <url>
+    <loc>https://farhaul.app/updates/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://farhaul.app/updates/1-1/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://farhaul.app/log/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://farhaul.app/log/1-1/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://farhaul.app/log/1-0-2/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
 </urlset>

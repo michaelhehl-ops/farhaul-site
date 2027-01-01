@@ -1,0 +1,22 @@
+/* Updates and Captain's log */
+.breadcrumbs { margin: 0 0 1.25rem; font-size: .92rem; color: var(--muted); }
+.breadcrumbs a { color: var(--muted); display: inline-block; padding: .15rem 0; }
+.news-copy { line-height: 1.6; overflow-wrap: break-word; }
+.news-copy section + section { margin-top: 2.5rem; }
+.news-copy section > h2:first-child { margin-top: 0; }
+.news-copy h3 { font-size: 1.06rem; margin: 1.5rem 0 .5rem; }
+.news-copy a:not(.store-badge) { color: var(--cyan); }
+.news-toc { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; margin-bottom: 2rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--stroke); }
+.news-toc a { display: inline-block; padding: .35rem 0; }
+.news-entry { max-width: 44rem; padding: 0 0 1.5rem; margin-bottom: 1.5rem; border-bottom: 1px solid var(--stroke-strong); }
+.news-entry h2 { margin: 0 0 .6rem; }
+.news-copy .news-meta { color: var(--muted); font-size: .92rem; margin-bottom: .4rem; }
+.news-end { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--stroke); }
+.news-copy .news-end { max-width: 44rem; }
+.news-end h2 { margin-top: 0; }
+.news-copy .news-publisher { color: var(--muted); font-size: .92rem; margin-top: 1.25rem; }
+.news-end .related-pages { margin-top: 1.5rem; }
+
+.news-shot { margin: 1.5rem 0; max-width: 23rem; }
+.news-shot img { display: block; width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--stroke-strong); }
+.news-shot figcaption { margin-top: .5rem; color: var(--muted); font-size: .92rem; line-height: 1.45; }

@@ -41,3 +41,7 @@ Apex — four **AAAA** records, host `@`:
 `www.farhaul.app` — **CNAME** to `michaelhehl-ops.github.io` (the account hostname only, with no repository name).
 
 After DNS has propagated and GitHub has issued a certificate, turn on **Enforce HTTPS** in the repository’s Pages settings.
+
+## Updates and Captain's log
+
+Update pages live in updates/, with the list in updates/index.html. Captain's log entries have their own folders under log/. For a new entry, copy an existing entry, update its text, canonical URL, social tags, and JSON-LD dates, and add it to the top of log/index.html. Also update the JSON-LD list on that index, sitemap.xml, and llms.txt.
