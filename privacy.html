@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy — Farhaul</title>
-  <meta name="description" content="Farhaul’s privacy policy: no ads, no tracking, no analytics. What stays on your device, what optional Apple services do, and the anonymous crash reports the game sends so we can fix bugs.">
+  <meta name="description" content="How the Farhaul app and farhaul.app handle your data. The app doesn't track you, and the website uses Google Analytics and the Meta pixel.">
   <meta name="theme-color" content="#0B1220">
   <link rel="icon" href="images/icon/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="images/icon/favicon-32.png">
@@ -13,7 +13,7 @@
   <link rel="canonical" href="https://farhaul.app/privacy.html">
   <meta property="og:site_name" content="Farhaul">
   <meta property="og:title" content="Privacy Policy — Farhaul">
-  <meta property="og:description" content="Farhaul’s privacy policy: no ads, no tracking, no analytics. What stays on your device, what optional Apple services do, and the anonymous crash reports the game sends so we can fix bugs.">
+  <meta property="og:description" content="How the Farhaul app and farhaul.app handle your data. The app doesn't track you, and the website uses Google Analytics and the Meta pixel.">
   <meta property="og:image" content="https://farhaul.app/images/og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -22,9 +22,27 @@
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Privacy Policy — Farhaul">
-  <meta name="twitter:description" content="Farhaul’s privacy policy: no ads, no tracking, no analytics. What stays on your device, what optional Apple services do, and the anonymous crash reports the game sends so we can fix bugs.">
+  <meta name="twitter:description" content="How the Farhaul app and farhaul.app handle your data. The app doesn't track you, and the website uses Google Analytics and the Meta pixel.">
   <meta name="twitter:image" content="https://farhaul.app/images/og.jpg">
   <meta name="twitter:image:alt" content="A weathered freighter with glowing cyan engines flies above a planet, with the sun rising over the horizon.">
+  <!-- Facebook Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1711224800455930');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+         src="https://www.facebook.com/tr?id=1711224800455930&ev=PageView&noscript=1"/>
+  </noscript>
+  <!-- End Facebook Pixel Code -->
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-069CDJ8X2Z"></script>
   <script>
@@ -66,7 +84,7 @@
     <header class="page-hero">
       <div class="wrap narrow">
         <h1>Privacy Policy</h1>
-        <p class="meta">Farhaul, published by Hehl Holdings LLC. Last updated 21 December 2026.</p>
+        <p class="meta">Farhaul, published by Hehl Holdings LLC. Last updated 30 December 2026.</p>
       </div>
     </header>
 
@@ -76,6 +94,7 @@
       <h2>The short version</h2>
       <p>The Farhaul app does not collect analytics, does not show ads, and does not track you across apps or websites. Farhaul has no third-party advertising or analytics SDKs, and it does not prompt for App Tracking Transparency because it does not track. The only data the app sends to us is an anonymous crash report if the game closes unexpectedly (see <a href="#crash-reports">Crash reports</a>), which is not linked to you and which you can turn off. The app’s privacy manifest declares that one data type (Crash Data, not linked to you, not used for tracking) and nothing else.</p>
       <p>You can play the entire game as a guest. In that mode, everything stays on your device.</p>
+      <p>On this website, we use Google Analytics and the Meta pixel. See <a href="#website">This website</a> for details.</p>
 
       <h2>Play as Guest</h2>
       <p>Guest saves are stored in the app’s own storage on your device. Nothing is sent to us, or to iCloud, unless you later choose to sign in and upload those saves.</p>
@@ -112,8 +131,9 @@
       <h2>App Store privacy label</h2>
       <p>Our App Privacy answer is <strong>Diagnostics &gt; Crash Data</strong>: collected, <strong>not linked to you</strong>, <strong>not used for tracking</strong>, and used only for app functionality (fixing crashes). Nothing else is collected. Under Apple’s definitions, a guest save that never leaves the device is not data we collect, Sign in with Apple’s identifier and iCloud data in your private database are used only to run the app for you, and Game Center data is held by Apple. This matches the App Store privacy label for Farhaul.</p>
 
-      <h2>This website</h2>
-      <p>The Farhaul website is a static site. It does not show ads and does not load social or advertising pixels. It uses Google Analytics 4 to measure basic website traffic (such as page views, referrers, and general device or region totals), which may set analytics cookies in your browser. We do not use it to sell data or run ads. Google’s privacy policy is at <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+        <h2 id="website">This website</h2>
+      <p>The Farhaul website is a static site. It doesn't show ads. It uses Google Analytics 4 to measure basic website traffic (such as page views, referrers, and general device or region totals), which may set analytics cookies in your browser. We do not use it to sell data or run ads. Google’s privacy policy is at <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+      <p>We use the Meta pixel on the farhaul.app website to measure our ads. When you visit a page, including through one of our ad links, Meta receives a record of that visit and may set cookies in your browser. The Farhaul app doesn't include the Meta pixel, and the app still doesn't collect any tracking data. You can read more in <a href="https://www.facebook.com/privacy/policy/">Meta's privacy policy</a>.</p>
       <p>If you send a message through the <a href="support.html#contact">support form</a>, the name you choose to give (if any), your email address, the topic, and your message are passed to <a href="https://formspree.io/">Formspree</a>, our form provider, so we can read your message and reply. We use that information only to respond to you. We do not add you to a mailing list. Formspree’s own privacy policy is at <a href="https://formspree.io/legal/privacy-policy/">formspree.io/legal/privacy-policy</a>.</p>
 
       <h2>Children</h2>
