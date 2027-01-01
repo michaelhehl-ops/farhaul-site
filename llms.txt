@@ -15,6 +15,7 @@ Tagline: Haul hard. Run lean. Retire legendary.
 
 ## Key facts
 
+- Current version: 1.1, released January 1, 2027.
 - Price: free to play. No energy timers, no paywalls.
 - Ads: none. The Farhaul app does not show advertisements and does not track you.
 - Website: farhaul.app uses Google Analytics and the Meta pixel to measure website traffic and ads.
@@ -40,10 +41,10 @@ Tagline: Haul hard. Run lean. Retire legendary.
 
 ## Updates and development log
 
-- [Farhaul updates](https://farhaul.app/updates/): upcoming and recent Farhaul updates.
-- [Farhaul 1.1](https://farhaul.app/updates/1-1/): coming soon, with outpost upgrades and defenses, harder late-game combat, bigger contracts, new free story chains, and cargo jettisoning.
+- [Farhaul updates](https://farhaul.app/updates/): recent Farhaul updates.
+- [Farhaul 1.1](https://farhaul.app/updates/1-1/): released January 1, 2027, with outpost upgrades and defenses, harder late-game combat, bigger contracts, new free story chains, and cargo jettisoning.
 - [Captain's log](https://farhaul.app/log/): development notes and release news.
-- [Captain's log: Farhaul 1.1 is coming soon](https://farhaul.app/log/1-1-coming/): a short note about the upcoming update.
+- [Captain's log: Farhaul 1.1 is out now](https://farhaul.app/log/1-1/): a short note about the January 1, 2027 release.
 - [Captain's log: Farhaul 1.0.2](https://farhaul.app/log/1-0-2/): outpost and iPhone Duo fixes in 1.0.2, plus the map changes from 1.0.1.
 
 ## Social
